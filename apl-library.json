@@ -1,0 +1,20 @@
+{
+  "name": "nptdms",
+  "package": "npTDMS",
+  "version": "1.0.0",
+  "title": "مكتبة nptdms — مكتبة nptdms للغة APL للغة APL",
+  "description": "مكتبة nptdms للغة APL. كلمات عربية للغة APL تلف حزمة nptdms.",
+  "entry": "nptdms_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "npTDMS"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "nptdms"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-nptdms"
+}
