@@ -24,7 +24,7 @@ pip install npTDMS
 
 ## الكلمات اللي بتضيفها
 
-**235 عنصراً عربياً** (الدوال: 219، الثوابت: 16).
+**229 عنصراً عربياً** (الدوال: 213، الثوابت: 16).
 
 | الكلمة | تقابل في Python | النوع |
 |---|---|---|
@@ -80,19 +80,15 @@ pip install npTDMS
 | `نبتدمس_أنواع_وينت_8` | `nptdms.types.Uint8` | دالة |
 | `نبتدمس_أنواع_يكستينديد_عشري` | `nptdms.types.ExtendedFloat` | دالة |
 | `نبتدمس_أنواع_يكستينديد_عشري_ويث_ونيت` | `nptdms.types.ExtendedFloatWithUnit` | دالة |
-| `نبتدمس_بيت_رانجيس_ميرج_بيت_رانجيس` | `nptdms.byte_ranges.merge_byte_ranges` | دالة |
-| `نبتدمس_بيت_رانجيس_يكستراكت_سيجمينتس` | `nptdms.byte_ranges.extract_segments` | دالة |
 | `نبتدمس_تدمس_بيانات_مقطع` | `nptdms.tdms.DataChunk` | دالة |
 | `نبتدمس_تدمس_بيانات_مقطع_جراوبس` | `nptdms.tdms.DataChunk.groups` | دالة |
 | `نبتدمس_تدمس_تدمس_تشانيل` | `nptdms.tdms.TdmsChannel` | دالة |
 | `نبتدمس_تدمس_تدمس_تشانيل_اس_داتافرام` | `nptdms.tdms.TdmsChannel.as_dataframe` | دالة |
 | `نبتدمس_تدمس_تدمس_تشانيل_اقرأ_بيانات` | `nptdms.tdms.TdmsChannel.read_data` | دالة |
 | `نبتدمس_تدمس_تدمس_تشانيل_بيانات_تشونكس` | `nptdms.tdms.TdmsChannel.data_chunks` | دالة |
-| `نبتدمس_تدمس_تدمس_تشانيل_بيت_رانجيس` | `nptdms.tdms.TdmsChannel.byte_ranges` | دالة |
 | `نبتدمس_تدمس_تدمس_تشانيل_وقت_تراك` | `nptdms.tdms.TdmsChannel.time_track` | دالة |
 | `نبتدمس_تدمس_تدمس_جمّع` | `nptdms.tdms.TdmsGroup` | دالة |
 | `نبتدمس_تدمس_تدمس_جمّع_اس_داتافرام` | `nptdms.tdms.TdmsGroup.as_dataframe` | دالة |
-| `نبتدمس_تدمس_تدمس_جمّع_بيت_رانجيس` | `nptdms.tdms.TdmsGroup.byte_ranges` | دالة |
 | `نبتدمس_تدمس_تدمس_جمّع_تشانيلس` | `nptdms.tdms.TdmsGroup.channels` | دالة |
 | `نبتدمس_تدمس_تدمس_ملف` | `nptdms.tdms.TdmsFile` | دالة |
 | `نبتدمس_تدمس_تدمس_ملف_أغلق` | `nptdms.tdms.TdmsFile.close` | دالة |
@@ -102,7 +98,6 @@ pip install npTDMS
 | `نبتدمس_تدمس_تدمس_ملف_اقرأ` | `nptdms.tdms.TdmsFile.read` | دالة |
 | `نبتدمس_تدمس_تدمس_ملف_اقرأ_ميتاداتا` | `nptdms.tdms.TdmsFile.read_metadata` | دالة |
 | `نبتدمس_تدمس_تدمس_ملف_بيانات_تشونكس` | `nptdms.tdms.TdmsFile.data_chunks` | دالة |
-| `نبتدمس_تدمس_تدمس_ملف_بيت_رانجيس` | `nptdms.tdms.TdmsFile.byte_ranges` | دالة |
 | `نبتدمس_تدمس_تدمس_ملف_جراوبس` | `nptdms.tdms.TdmsFile.groups` | دالة |
 | `نبتدمس_تدمس_تشانيل_بيانات_مقطع` | `nptdms.tdms.ChannelDataChunk` | دالة |
 | `نبتدمس_تدمس_تشانيل_سيجمينت_ستاتوس` | `nptdms.tdms.ChannelSegmentStatus` | دالة |
@@ -173,7 +168,6 @@ pip install npTDMS
 | `نبتدمس_ريدير_تدمس_ريدير_اقرأ_راو_بيانات` | `nptdms.reader.TdmsReader.read_raw_data` | دالة |
 | `نبتدمس_ريدير_تدمس_ريدير_اقرأ_راو_بيانات_فور_تشانيل` | `nptdms.reader.TdmsReader.read_raw_data_for_channel` | دالة |
 | `نبتدمس_ريدير_تدمس_ريدير_اقرأ_ميتاداتا` | `nptdms.reader.TdmsReader.read_metadata` | دالة |
-| `نبتدمس_ريدير_تدمس_ريدير_جلب_بيت_رانجيس` | `nptdms.reader.TdmsReader.get_byte_ranges` | دالة |
 | `نبتدمس_ريدير_تدمس_ريدير_هل_فهرس_ملف_فقط` | `nptdms.reader.TdmsReader.is_index_file_only` | دالة |
 | `نبتدمس_ريدير_وبجيكت_ميتاداتا` | `nptdms.reader.ObjectMetadata` | دالة |
 | `نبتدمس_سجل_سجل_ماناجير` | `nptdms.log.LogManager` | دالة |
