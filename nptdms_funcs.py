@@ -1,6 +1,6 @@
 """مولّد تلقائياً — مكتبة nptdms لـ APL.
 
-مكتبة nptdms للغة APL.
+مكتبة nptdms — مكتبة nptdms للغة APL للغة APL.
 
 كل الأسماء وُلّدت آلياً من معرّفات الحزمة الحقيقية nptdms، وتُرجم كل اسم إلى مسار
 Python كامل. كل عنصر يشير إلى كائن Python حقيقي في الحزمة.
@@ -61,19 +61,15 @@ NPTDMS_FUNCS = {
     "نبتدمس_أنواع_وينت_8": "nptdms.types.Uint8",
     "نبتدمس_أنواع_يكستينديد_عشري": "nptdms.types.ExtendedFloat",
     "نبتدمس_أنواع_يكستينديد_عشري_ويث_ونيت": "nptdms.types.ExtendedFloatWithUnit",
-    "نبتدمس_بيت_رانجيس_ميرج_بيت_رانجيس": "nptdms.byte_ranges.merge_byte_ranges",
-    "نبتدمس_بيت_رانجيس_يكستراكت_سيجمينتس": "nptdms.byte_ranges.extract_segments",
     "نبتدمس_تدمس_بيانات_مقطع": "nptdms.tdms.DataChunk",
     "نبتدمس_تدمس_بيانات_مقطع_جراوبس": "nptdms.tdms.DataChunk.groups",
     "نبتدمس_تدمس_تدمس_تشانيل": "nptdms.tdms.TdmsChannel",
     "نبتدمس_تدمس_تدمس_تشانيل_اس_داتافرام": "nptdms.tdms.TdmsChannel.as_dataframe",
     "نبتدمس_تدمس_تدمس_تشانيل_اقرأ_بيانات": "nptdms.tdms.TdmsChannel.read_data",
     "نبتدمس_تدمس_تدمس_تشانيل_بيانات_تشونكس": "nptdms.tdms.TdmsChannel.data_chunks",
-    "نبتدمس_تدمس_تدمس_تشانيل_بيت_رانجيس": "nptdms.tdms.TdmsChannel.byte_ranges",
     "نبتدمس_تدمس_تدمس_تشانيل_وقت_تراك": "nptdms.tdms.TdmsChannel.time_track",
     "نبتدمس_تدمس_تدمس_جمّع": "nptdms.tdms.TdmsGroup",
     "نبتدمس_تدمس_تدمس_جمّع_اس_داتافرام": "nptdms.tdms.TdmsGroup.as_dataframe",
-    "نبتدمس_تدمس_تدمس_جمّع_بيت_رانجيس": "nptdms.tdms.TdmsGroup.byte_ranges",
     "نبتدمس_تدمس_تدمس_جمّع_تشانيلس": "nptdms.tdms.TdmsGroup.channels",
     "نبتدمس_تدمس_تدمس_ملف": "nptdms.tdms.TdmsFile",
     "نبتدمس_تدمس_تدمس_ملف_أغلق": "nptdms.tdms.TdmsFile.close",
@@ -83,7 +79,6 @@ NPTDMS_FUNCS = {
     "نبتدمس_تدمس_تدمس_ملف_اقرأ": "nptdms.tdms.TdmsFile.read",
     "نبتدمس_تدمس_تدمس_ملف_اقرأ_ميتاداتا": "nptdms.tdms.TdmsFile.read_metadata",
     "نبتدمس_تدمس_تدمس_ملف_بيانات_تشونكس": "nptdms.tdms.TdmsFile.data_chunks",
-    "نبتدمس_تدمس_تدمس_ملف_بيت_رانجيس": "nptdms.tdms.TdmsFile.byte_ranges",
     "نبتدمس_تدمس_تدمس_ملف_جراوبس": "nptdms.tdms.TdmsFile.groups",
     "نبتدمس_تدمس_تشانيل_بيانات_مقطع": "nptdms.tdms.ChannelDataChunk",
     "نبتدمس_تدمس_تشانيل_سيجمينت_ستاتوس": "nptdms.tdms.ChannelSegmentStatus",
@@ -154,7 +149,6 @@ NPTDMS_FUNCS = {
     "نبتدمس_ريدير_تدمس_ريدير_اقرأ_راو_بيانات": "nptdms.reader.TdmsReader.read_raw_data",
     "نبتدمس_ريدير_تدمس_ريدير_اقرأ_راو_بيانات_فور_تشانيل": "nptdms.reader.TdmsReader.read_raw_data_for_channel",
     "نبتدمس_ريدير_تدمس_ريدير_اقرأ_ميتاداتا": "nptdms.reader.TdmsReader.read_metadata",
-    "نبتدمس_ريدير_تدمس_ريدير_جلب_بيت_رانجيس": "nptdms.reader.TdmsReader.get_byte_ranges",
     "نبتدمس_ريدير_تدمس_ريدير_هل_فهرس_ملف_فقط": "nptdms.reader.TdmsReader.is_index_file_only",
     "نبتدمس_ريدير_وبجيكت_ميتاداتا": "nptdms.reader.ObjectMetadata",
     "نبتدمس_سجل_سجل_ماناجير": "nptdms.log.LogManager",
@@ -249,12 +243,12 @@ NPTDMS_CONSTS = {
     "نبتدمس_سكالينج_كورينت_يكسيتاتيون": "nptdms.scaling.CURRENT_EXCITATION",
 }
 
-IMPORT_MODULES = ['nptdms', 'nptdms.base_segment', 'nptdms.byte_ranges', 'nptdms.channel_data', 'nptdms.common', 'nptdms.daqmx', 'nptdms.export.hdf_export', 'nptdms.export.pandas_export', 'nptdms.log', 'nptdms.reader', 'nptdms.scaling', 'nptdms.tdms', 'nptdms.tdms_segment', 'nptdms.tdmsinfo', 'nptdms.thermocouples', 'nptdms.timestamp', 'nptdms.types', 'nptdms.utils', 'nptdms.writer']
+IMPORT_MODULES = ['nptdms', 'nptdms.base_segment', 'nptdms.channel_data', 'nptdms.common', 'nptdms.daqmx', 'nptdms.export.hdf_export', 'nptdms.export.pandas_export', 'nptdms.log', 'nptdms.reader', 'nptdms.scaling', 'nptdms.tdms', 'nptdms.tdms_segment', 'nptdms.tdmsinfo', 'nptdms.thermocouples', 'nptdms.timestamp', 'nptdms.types', 'nptdms.utils', 'nptdms.writer']
 IMPORT_CHECK = r"(?<![\w.])(?:nptdms)\."
 IMPORT_STATEMENT = "import " + ", ".join(IMPORT_MODULES)
 
 NPTDMS_HELP = [
-    "# nptdms - مكتبة nptdms للغة APL",
+    "# nptdms - مكتبة nptdms — مكتبة nptdms للغة APL للغة APL",
 ]
 
 _NPTDMS_TOKEN = re.compile(
